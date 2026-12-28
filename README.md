@@ -2,6 +2,10 @@
 
 <!-- mcp-name: com.hasdata/google-scholar -->
 
+This server gives AI clients the [HasData Google Scholar API](https://hasdata.com/apis/google-scholar-api?utm_source=github&utm_medium=syndication&utm_campaign=google-scholar-mcp).
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=google-scholar-mcp) | [API documentation](https://docs.hasdata.com/apis/google-scholar/scholar?utm_source=github&utm_medium=syndication&utm_campaign=google-scholar-mcp)
+
 A hosted [Google Scholar MCP server](https://hasdata.com/mcp/google-scholar?utm_source=github&utm_medium=syndication&utm_campaign=google-scholar-mcp&utm_content=readme-intro) that gives Claude, Cursor, Windsurf and any other MCP client two read-only Google Scholar tools. Search the literature with Scholar's own operators, year ranges and cited-by lookups, then pull a paper's citation in five styles with its BibTeX and EndNote export links, both as structured JSON, with nothing to host.
 
 It reads public Google Scholar pages that a signed-out visitor can see.
