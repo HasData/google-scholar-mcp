@@ -401,6 +401,7 @@ Author names, affiliations and Scholar profile ids are personal data, even thoug
 
 ## HasData links
 
+- [Google Scholar API](https://hasdata.com/apis/google-scholar-api?utm_source=github&utm_medium=syndication&utm_campaign=google-scholar-mcp), the product page and request builder
 - [Google Scholar API documentation](https://docs.hasdata.com/apis/google-scholar/scholar?utm_source=github&utm_medium=syndication&utm_campaign=google-scholar-mcp), the REST endpoints behind these tools
 - [Citation formats endpoint](https://docs.hasdata.com/apis/google-scholar/cite?utm_source=github&utm_medium=syndication&utm_campaign=google-scholar-mcp)
 - [MCP server documentation](https://docs.hasdata.com/mcp-server?utm_source=github&utm_medium=syndication&utm_campaign=google-scholar-mcp)
